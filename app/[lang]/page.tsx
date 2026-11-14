@@ -478,6 +478,15 @@ export default async function LangPage({ params }: { params: Promise<{ lang: str
             <h2 className="download-title" id="dl-heading">{t['dl.title']}</h2>
             <p className="download-subtitle">{t['dl.subtitle']}</p>
             <div className="store-buttons">
+              <a href={storeUrls.playStore} className="store-btn" target="_blank" rel="noopener noreferrer" aria-label="Get it on Google Play">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28" aria-hidden="true">
+                  <path d="M3.18 23.76c.37.21.8.26 1.24.14l12.44-7.18-2.82-2.82L3.18 23.76zm-1.63-20L13.42 12 1.55.24C1.21.4.99.75.99 1.18v21.64c0 .43.22.78.56.94zM20.44 10.45l-2.6-1.5L14.66 12l3.18 3.18 2.62-1.51c.74-.43.74-1.79-.02-2.22zM4.42.1L16.86 7.28 14.04 10.1 4.42.1z"/>
+                </svg>
+                <div className="store-text">
+                  <span className="store-label">{t['dl.gp.label']}</span>
+                  <span className="store-name">Google Play</span>
+                </div>
+              </a>
               <a href={storeUrls.appStore} className="store-btn" target="_blank" rel="noopener noreferrer" aria-label="Download on the App Store">
                 <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28" aria-hidden="true">
                   <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98l-.06.04c-.22.14-2.19 1.28-2.17 3.83.03 3.02 2.65 4.03 2.68 4.04l-.09.27z"/>
@@ -486,15 +495,6 @@ export default async function LangPage({ params }: { params: Promise<{ lang: str
                 <div className="store-text">
                   <span className="store-label">{t['dl.as.label']}</span>
                   <span className="store-name">App Store</span>
-                </div>
-              </a>
-              <a href={storeUrls.playStore} className="store-btn" target="_blank" rel="noopener noreferrer" aria-label="Get it on Google Play">
-                <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28" aria-hidden="true">
-                  <path d="M3.18 23.76c.37.21.8.26 1.24.14l12.44-7.18-2.82-2.82L3.18 23.76zm-1.63-20L13.42 12 1.55.24C1.21.4.99.75.99 1.18v21.64c0 .43.22.78.56.94zM20.44 10.45l-2.6-1.5L14.66 12l3.18 3.18 2.62-1.51c.74-.43.74-1.79-.02-2.22zM4.42.1L16.86 7.28 14.04 10.1 4.42.1z"/>
-                </svg>
-                <div className="store-text">
-                  <span className="store-label">{t['dl.gp.label']}</span>
-                  <span className="store-name">Google Play</span>
                 </div>
               </a>
             </div>
